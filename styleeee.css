@@ -1,0 +1,68 @@
+/* Styling Footer */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.social-links {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* Jarak antar ikon */
+}
+
+.social-icon {
+    display: inline-block;
+    width: 50px; /* Ukuran ikon */
+    height: 50px;
+    background-color: white;
+    border-radius: 50%; /* Bentuk lingkaran */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    overflow: hidden; /* Penting untuk efek transisi warna */
+}
+
+.social-icon img {
+    width: 70%; /* Ukuran logo di dalam lingkaran */
+    height: 70%;
+    object-fit: contain;
+}
+
+/* Animasi Hover untuk Ikon Sosmed */
+.social-icon:hover {
+    transform: translateY(-8px) scale(1.1); /* Ikon naik dan membesar */
+    box-shadow: 0 8px 15px rgba(0,0,0,0.5);
+}
+
+/* Warna Latar Belakang saat Hover */
+.social-icon.instagram:hover {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); /* Warna Instagram */
+}
+
+.social-icon.tiktok:hover {
+    background-color: #000000; /* Warna TikTok */
+}
+
+.social-icon.instagram:hover img,
+.social-icon.tiktok:hover img {
+    filter: brightness(0) invert(1); /* Membuat logo putih saat di-hover dengan background warna */
+}
+
+/* Animasi Denyut (Pulse) otomatis pada ikon */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.social-icon {
+    animation: pulse 2s infinite ease-in-out;
+}

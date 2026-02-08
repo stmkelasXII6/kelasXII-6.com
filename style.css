@@ -1,0 +1,42 @@
+/* Styling Logo */
+.logo-container {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-kelas {
+    width: 100px; /* Ukuran logo, bisa kamu sesuaikan */
+    height: auto;
+    border-radius: 50%; /* Jika logo ingin berbentuk lingkaran */
+    background: white;
+    padding: 5px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    
+    /* Panggil animasi di sini */
+    animation: floatingLogo 3s ease-in-out infinite, glow 2s ease-in-out infinite alternate;
+}
+
+/* Animasi 1: Melayang (Floating) */
+@keyframes floatingLogo {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Animasi 2: Efek Cahaya (Glowing) */
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px #fff, 0 0 20px #3498db;
+    }
+    to {
+        box-shadow: 0 0 20px #fff, 0 0 40px #2c3e50;
+    }
+}
+
+/* Animasi tambahan: Saat logo di-hover akan berputar */
+.logo-kelas:hover {
+    transform: rotate(360deg) scale(1.2);
+    transition: transform 0.8s ease-in-out;
+}
